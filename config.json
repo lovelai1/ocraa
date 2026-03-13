@@ -1,0 +1,110 @@
+{
+  "tokens_paths": [
+    "1.json",
+    "2.json",
+    "3.json",
+    "4.json",
+    "5.json",
+    "6.json",
+    "7.json",
+    "8.json",
+    "9.json",
+    "10.json",
+    "11.json",
+    "12.json",
+    "13.json",
+    "14.json",
+    "15.json",
+    "16.json",
+    "17.json",
+    "18.json",
+    "19.json",
+    "20.json",
+    "21.json",
+    "22.json",
+    "23.json",
+    "24.json",
+    "25.json",
+    "26.json",
+    "27.json",
+    "28.json",
+    "29.json",
+    "30.json",
+    "31.json",
+    "32.json",
+    "33.json",
+    "34.json",
+    "35.json",
+    "36.json",
+    "37.json",
+    "38.json",
+    "39.json",
+    "40.json",
+    "41.json",
+    "42.json",
+    "43.json",
+    "44.json",
+    "45.json",
+    "46.json",
+    "47.json",
+    "48.json"
+  ],
+
+  "processed_path": "processed.json",
+
+  "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "tessdata_dir": "C:\\Program Files\\Tesseract-OCR\\tessdata",
+
+  "window_capture": {
+    "enabled": true,
+    "pid": 5908,
+    "allow_minimized": false
+  },
+
+  "capture_region": {
+    "left": 160,
+    "top": 942,
+    "width": 263,
+    "height": 34
+  },
+
+  "overlay": {
+    "enabled": true,
+    "border_px": 2,
+    "label": "",
+    "click_through": true
+  },
+
+  "ocr": {
+    "lang": "mc",
+    "psm": 7,
+    "oem": 1,
+    "scale": 4.0,
+    "autocontrast": true,
+    "blur_radius": 0.6
+  },
+
+  "logic": {
+    "stable_reads": 2,
+    "min_len": 3,
+    "max_len": 15,
+    "loop_sleep_sec": 0.05
+  },
+
+  "api": {
+    "enabled": true,
+    "switch_interval_sec": 6.0,
+    "min_request_interval_sec": 2.2,
+    "max_candidates": 8,
+    "max_depth": 2,
+    "cache_variant_check": 4,
+    "queue_maxsize": 800,
+    "auth_401_cooldown_sec": 60.0,
+    "auth_401_max_failures": 3
+  },
+
+  "debug": {
+    "print_ocr": true,
+    "print_events": true
+  }
+}
